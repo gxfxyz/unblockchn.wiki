@@ -1,5 +1,3 @@
-# 在华硕梅林固件（Asuswrt-Merlin）路由器上安装 Entware
-
 1. 插入一个 U 盘到路由器。
 
 2. 路由器启用 JFFS 和 SSH：
