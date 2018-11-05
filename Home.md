@@ -1,1 +1,1 @@
-Welcome to the unblockchn wiki!
+[[在华硕梅林固件（Asuswrt Merlin）路由器上安装 Entware|在华硕梅林固件（Asuswrt Merlin）路由器上安装 Entware]]
