@@ -62,6 +62,15 @@ $ mount -t ext3 /dev/sda1 /tmp/mnt/sda1
 
 5. 安装 Entware：
 
+梅林固件版本 384.15 及以上：
+```console
+$ amtm
+1  # 第一次运行选择配色主题
+i  # 显示所有命令菜单
+ep  # 安装 Entware
+```
+
+梅林固件版本 384.15 以下：
 ```console
 $ entware-setup.sh
 ```
